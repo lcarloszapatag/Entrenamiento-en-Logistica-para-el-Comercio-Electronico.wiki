@@ -7,6 +7,8 @@ En envíos locales como Bogotá tenemos las siguientes opciones:
 
  * Empresas de Economía colaborativa
 
+![Screenshot](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/empresas-mensajerias.png?raw=true)
+
    * Son empresas con base tecnológica que habilitan una plataforma(app) que conecta a usuarios que requieren un servicio logístico que distribución con una persona que cuenta con el tiempo y los recursos.
    
 
