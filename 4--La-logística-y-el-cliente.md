@@ -9,5 +9,7 @@ En envíos locales como Bogotá tenemos las siguientes opciones:
 
 
  * Logística Propia
+  
+    * Con vehículos Propios o con personal contratado directamente por la empresa.
 
 ![Screenshot](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/opciones-envios-locales.png?raw=true)
