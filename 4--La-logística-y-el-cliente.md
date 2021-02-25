@@ -6,6 +6,9 @@ Continuamos con la clase de ayer de la logística de los envíos
 En envíos locales como Bogotá tenemos las siguientes opciones:
 
  * Empresas de Economía colaborativa
+   
+
+   *Aplica para entregas urbanas o Zonas metropolitanas: Ejemplo: Mensajeros urbanos ,VuelpApp,etc.
 
 
  * Logística Propia
