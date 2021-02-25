@@ -6,5 +6,7 @@ Welcome to the Entrenamiento-en-Logistica-para-el-Comercio-Electronico wiki!
 ![Screenshot](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/entrenamiento%20Logistica%20Comercio%20Electronico.jpg?raw=true)
 
 Notas de Curso de Entrenamiento en Logística para el Comercio Electrónico Dictado por el 
-Consultorio de la Camara de Comercio Electronico De la Universidad Ean.
+Consultorio de la Cámara de Comercio Electrónico De la Universidad Ean.
+
+ ## [4.La Logística y los  Clientes](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/wiki/4--La-log%C3%ADstica-y-el-cliente)
 
