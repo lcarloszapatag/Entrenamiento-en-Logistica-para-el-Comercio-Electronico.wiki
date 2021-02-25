@@ -12,6 +12,8 @@ En envíos locales como Bogotá tenemos las siguientes opciones:
 
    * Aplica para entregas urbanas o Zonas metropolitanas: Ejemplo: Mensajeros urbanos ,VuelpApp,etc.
 
+   *A través de la plataforma el vendedor realiza la solicitud del servicio, el pago, y el seguimiento hasta la entrega del envió.
+
 
  * Logística Propia
   
