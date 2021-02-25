@@ -5,6 +5,9 @@ Continuamos con la clase de ayer de la logística de los envíos
 
 En envíos locales como Bogotá tenemos las siguientes opciones:
 
+
+ * Empresas de mensajería.
+
  * Empresas de Economía colaborativa
 
 ![Screenshot](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/empresas-mensajerias.png?raw=true)
