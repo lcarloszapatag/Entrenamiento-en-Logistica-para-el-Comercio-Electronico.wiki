@@ -50,12 +50,13 @@ No hay integración de las redes sociales con las plataformas de transporte(segu
   * Integración Trazabilidad
 
    ```
-Esta integración se hace entre el comercio electrónico y las
-Empresas de logística
+    Esta integración se hace entre el comercio electrónico y las
+    Empresas de logística
 
-Transferir automáticamente el estados de los envíos
-como por ejemplo si esta en la bodega, en transito nacional
-,en distribución, entregado o no integrado     
+     Transferir automáticamente el estados de los envíos
+     como por ejemplo si esta en la bodega, en transito nacional
+     ,en distribución, entregado o no integrado 
+    
    ```
 
 ![](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/comercio%20electronico-latinoamerica.jpg?raw=true)
