@@ -17,6 +17,7 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 
 * Redes Sociales
+![efectos redes sociales en el e-commerce](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/efectos-redes-sociales-ecommerce.jpg?raw=true)
 
 No hay integración de las redes sociales con las plataformas de transporte(seguimiento de guias,transporte)
 
