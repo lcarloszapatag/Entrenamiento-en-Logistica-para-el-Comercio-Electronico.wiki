@@ -37,6 +37,8 @@ No hay integración de las redes sociales con las plataformas de transporte(segu
     las guías que identificara los envíos durante todo el proceso logístico
 
    * Integración logística inversa   
+
+     Beneficios: Facilitar y agilizar los procesos de alistamiento de envios.
     ```
     
 
