@@ -1,3 +1,12 @@
 # wiki La logística y la tecnología
 
 ![](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/La%20logistica%20y%20la%20tecnologia.jpg?raw=true)
+
+Actualmente hay tres modelos en tecnología en comercio electrónico:
+
+* Markerplace
+
+* Tienda propia
+
+* Redes Sociales
+
