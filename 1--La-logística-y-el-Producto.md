@@ -5,3 +5,5 @@
  * ¿Cuáles son las características del producto?
 
  * ¿Donde esta el proveedor?
+
+ * ¿ Donde se va a almacenar?
