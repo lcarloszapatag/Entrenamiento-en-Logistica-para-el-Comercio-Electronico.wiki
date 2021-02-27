@@ -20,8 +20,9 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 No hay integración de las redes sociales con las plataformas de transporte(seguimiento de guias,transporte)
 
+ ## 2. Integraciones tecnológicas en Comercio electrónico 
 
-* Integraciones Tecnológicas
+* Tipos Integraciones Tecnológicas
  
   * Integración Control de inventarios
 
