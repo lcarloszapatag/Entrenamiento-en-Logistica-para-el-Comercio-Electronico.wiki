@@ -26,11 +26,17 @@ No hay integración de las redes sociales con las plataformas de transporte(segu
 
   * Integración generación de guías
   ```
-   Esta integración se hace entre la plataforma de comercio electrónico y las empresas de logística
+   * Esta integración se hace entre la plataforma de comercio electrónico y las empresas de logística
    
-   Transferir de forma automática al sistema de información de la empresa de logística, los datos del comprador(nombre, dirección, ciudad y teléfono) 
+   Transferir de forma automática al sistema de información de la empresa de logística,
+   los datos del comprador(nombre, dirección, ciudad y teléfono) 
 
-   y del envió valor(declarado) capturados en le momento de la venta del producto.  
+   y del envió valor(declarado) capturados en le momento de la venta del producto.
+
+   * Esta integración permite  que el comercio genere de forma automática 
+    las guías que identificara los envíos durante todo el proceso logístico
+
+   * Integración logística inversa   
     ```
     
 
@@ -42,3 +48,4 @@ No hay integración de las redes sociales con las plataformas de transporte(segu
 
 
 
+ 
