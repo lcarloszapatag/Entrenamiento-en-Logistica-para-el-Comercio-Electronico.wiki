@@ -8,7 +8,13 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 * Tienda propia
 
+![infografia ecommerce vs markeplace](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/ecommerceVsMarkeplace.jpg?raw=true)
+
+
 * Redes Sociales
+![](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/comercio%20electronico-latinoamerica.jpg?raw=true)
 
 ![infografia ecommerce vs markeplace](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/ecommerceVsMarkeplace.jpg?raw=true)
+
+
 
