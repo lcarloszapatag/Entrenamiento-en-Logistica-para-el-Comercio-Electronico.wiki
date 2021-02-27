@@ -17,7 +17,9 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 
 * Redes Sociales
-![efectos redes sociales en el e-commerce](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/efectos-redes-sociales-ecommerce.jpg?raw=true)
+
+
+![efectos redes sociales en el e-commerce](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/efectos-de-las-redes-sociales-en-el-ecommerce.jpg?raw=true)
 
 No hay integración de las redes sociales con las plataformas de transporte(seguimiento de guias,transporte)
 
@@ -41,7 +43,7 @@ No hay integración de las redes sociales con las plataformas de transporte(segu
 
    * Integración logística inversa   
 
-     Beneficios: Facilitar y agilizar los procesos de alistamiento de envios.
+     Beneficios: Facilitar y agilizar los procesos de alistamiento de envíos.
     ```
     
 
