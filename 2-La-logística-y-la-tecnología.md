@@ -19,6 +19,15 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 No hay integración de las redes sociales con las plataformas de transporte(seguimiento de guias,transporte)
 
+
+* Integraciones Tecnológicas
+ 
+  * Integración Control de inventarios
+
+  * Integración generación de guías
+
+  * Integración Trazabilidad
+
 ![](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/comercio%20electronico-latinoamerica.jpg?raw=true)
 
 !
