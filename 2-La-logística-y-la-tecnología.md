@@ -8,6 +8,9 @@ Actualmente hay tres modelos  Negocio en tecnología en comercio electrónico:
 
 * Tienda propia
 
+  * Diseños preediseñados:woocommer,prestashop,shoppiffi. etc
+
+  * Desarrollo Propio.
 ![infografia ecommerce vs markeplace](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/ecommerceVsMarkeplace.jpg?raw=true)
 
 
