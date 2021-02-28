@@ -133,7 +133,8 @@ Nota:
       mejorar el proceso de devoluciones 
 
 
-      Riesgos de no tener un buen servicio al cliente  nos pueden llamar las autoridades
+      Riesgos de no tener un buen servicio al cliente  nos pueden  generar el llamado de 
+      las autoridades a generar procesos de cierre empresa, multas etc
 
      
      .
