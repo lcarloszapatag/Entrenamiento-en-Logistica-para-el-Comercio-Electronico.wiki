@@ -74,4 +74,7 @@ Nota:
        Entrega de los envíos en un centro de atención 
 
            Después de que el comprador realiza la solicitud de devolución al vendedor, la empresa
-           envía un sms, WhatApp o correo electrónico al comprador informándole el código con el que puede presentarse con el producto a devolver a un centro atención, una vez recibido por parte de la empresa de mensajería será enviado a las instalaciones del vendedor
+           envía un sms, WhatApp o correo electrónico al comprador informándole 
+          el código con el que puede presentarse con el producto a devolver a un centro atención,
+           una vez recibido por parte de la empresa de mensajería 
+          será enviado a las instalaciones del vendedor
