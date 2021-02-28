@@ -110,6 +110,8 @@ Nota:
 
        Especificar al comprador tener el valor exacto....
 
+       Riesgos de falsificación bonos sodexo...
+
        
 
 * ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
