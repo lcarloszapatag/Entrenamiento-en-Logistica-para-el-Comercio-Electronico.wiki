@@ -6,5 +6,7 @@ wicki La logística, el pago y las devoluciones
 
 * Pago contra entrega
 
+![Pago contra entrega con tarjeta](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/pagos-contraentrega-con-tarjeta.jpg?raw=true)
+
 * Logística Inversa 
 
