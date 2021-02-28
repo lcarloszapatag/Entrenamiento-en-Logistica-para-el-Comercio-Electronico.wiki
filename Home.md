@@ -10,7 +10,7 @@ Consultorio de la Cámara de Comercio Electrónico De la Universidad Ean.
 
  ## [1.La logística y el Producto  ](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/wiki/1--La-log%C3%ADstica-y-el-Producto)
 
-
+## [3. La logística y Tecnología](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/wiki/2-La-log%C3%ADstica-y-la-tecnolog%C3%ADa)
 
 ## [3. La logística y devoluciones](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/wiki/3-La-log%C3%ADstica,-el-pago-y-las-devoluciones.)
 
