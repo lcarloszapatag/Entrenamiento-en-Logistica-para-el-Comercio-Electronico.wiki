@@ -36,3 +36,10 @@ Capacidad de Producción-despacho
 Tiempo de Transporte
 
 Quien asumirá el transporte
+
+## 3. importación
+
+
+* Transporte internacional
+
+ * Aéreo o marítimo-Empresa d transporte internacional. Contenedor-carga suelta.
