@@ -118,6 +118,12 @@ Nota:
 
       Construyan un modelo de de logística inversa que sea sostenible
       también cuente con integración tecnológica a pesar de sus costos
-      tener claro los costos con los proveedores de envíos
+      tener claro los costos con los proveedores de envíos.
+
+
+     Mas de un tema de precios los clientes valoran mas la experiencia de atención
+     al cliente, las devoluciones sean lo mas rápido posible, se pueda por ejemplo darle la opción de comprar
+     otro producto sin recargo.
+     .
 
 
