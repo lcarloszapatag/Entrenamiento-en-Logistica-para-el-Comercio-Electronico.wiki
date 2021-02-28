@@ -19,3 +19,16 @@
   Condiciones especiales
 
   Valor
+
+## 3. El proveedor
+ Urbano
+
+Nacional             
+
+Internacional
+
+Capacidad de Producción-despacho
+
+Tiempo de Transporte
+
+Quien asumirá el transporte
