@@ -128,7 +128,9 @@ Nota:
 
 * ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
 
-      Buscar la manera que los clientes que paguen contra entrega nos compren en linea , y asi ganarnos su confianza 
+      Buscar la manera que los clientes que paguen contra entrega nos compren en linea , y así ganarnos su confianza
+
+      mejorar el proceso de devoluciones 
 
      
      .
