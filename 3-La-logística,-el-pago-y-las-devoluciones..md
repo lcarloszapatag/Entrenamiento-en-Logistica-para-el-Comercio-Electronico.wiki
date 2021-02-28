@@ -55,5 +55,7 @@ Nota:
 
          Tiempos
 
-    
+   Nota sobre lógica inversa:
+
+> No todos los prestadores de logística prestan este servicio. El servicio tiene costo...
 
