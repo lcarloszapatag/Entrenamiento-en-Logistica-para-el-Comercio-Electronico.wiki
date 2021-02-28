@@ -85,8 +85,8 @@ Nota:
 
 * ¿ Cual es la clave del éxito de dafiti con esta forma de pago?
 
-     Tener claro el costo del envió, de alguna forma tiene que
-     que salir este costo 
+       Tener claro el costo del envió, de alguna forma tiene que
+       que salir este costo 
 
 * Algunas recomendaciones para tener un buen modelo de logística inversa
 
