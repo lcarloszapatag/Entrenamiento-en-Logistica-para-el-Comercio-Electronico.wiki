@@ -31,5 +31,10 @@ wicki La logística, el pago y las devoluciones
         hacer el acuerdo comercial, el pago se puede hacer diario, semanal 
         o quincenal según las políticas de cada empresa 
 
+
+Estadística de pago electrónico en Colombia :
+
+> Cerca del 50% del pago es ooflline, usa pago contra entrega o utiliza medios como baloto
+
 * Logística Inversa 
 
