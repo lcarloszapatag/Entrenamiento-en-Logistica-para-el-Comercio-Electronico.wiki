@@ -58,7 +58,11 @@ Nota:
    Nota sobre logística inversa inversa:
 
 > No todos los prestadores de logística prestan este servicio. El servicio tiene costo...
-> Averiguar los tiempos, para decirle al cliente  y prestarle un buen servicio de logistica
+> Averiguar los tiempos, para decirle al cliente  y prestarle un buen servicio de logística
 >Debe haber una logística para la devolución del dinero, debe hacer una logística para ello
 
    * Formas Logística Inversa 
+
+       Recolecciones en las instalaciones del comprador
+
+       Entrega de los envíos en un centro de atención 
