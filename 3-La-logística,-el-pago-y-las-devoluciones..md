@@ -36,5 +36,9 @@ Estadística de pago electrónico en Colombia :
 
 > Cerca del 50% del pago es ooflline, usa pago contra entrega o utiliza medios como baloto
 
+Nota:
+
+> Si el cliente se arrepiente de la compra ,el operador de envíos nos cobra el frete 
+
 * Logística Inversa 
 
