@@ -8,7 +8,12 @@ wicki La logística, el pago y las devoluciones
 
 ![Pago contra entrega con tarjeta](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/pagos-contraentrega-con-tarjeta.jpg?raw=true)
 
-La seguridad, puntualidad y precios son altamente valorados en el uso de comercio electronico
+  *La seguridad, puntualidad y precios son altamente valorados en el uso de comercio electronico
+
+   Tipos de pagos:
+
+   Pago contra entrega sodexo
+
 
 * Logística Inversa 
 
