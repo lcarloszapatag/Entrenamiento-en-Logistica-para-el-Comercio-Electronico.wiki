@@ -138,6 +138,7 @@ Nota:
       
       Tener en cuenta que el costo de esta operación esta entre 2 al 5 % y los volúmenes de venta.
      
+     en el comercio electrónico debe haber una parte que me muestre los cambios y devoluciones
      .
 
 
