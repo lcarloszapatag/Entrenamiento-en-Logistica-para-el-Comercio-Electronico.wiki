@@ -16,7 +16,8 @@ wicki La logística, el pago y las devoluciones
    * Preguntas
 
     ¿El cliente puede ver el contenido antes de pagar?
-     No el destinatario  debe pagar el envió antes de abrirlo, la empresa logística no permite la apertura del producto 
+        No el destinatario  debe pagar el envió antes de abrirlo,
+        la empresa logística no permite la apertura del producto 
 
     ¿El cliente puede pagar solo en efectivo?
 
