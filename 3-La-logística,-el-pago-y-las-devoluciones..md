@@ -87,6 +87,6 @@ Nota:
 
 * Algunas recomendaciones para tener un buen modelo de logística inversa
 
-*¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
+* ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
 
 
