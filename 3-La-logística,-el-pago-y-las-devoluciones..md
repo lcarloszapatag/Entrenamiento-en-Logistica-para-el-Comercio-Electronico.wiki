@@ -79,6 +79,14 @@ Nota:
            una vez recibido por parte de la empresa de mensajería 
           será enviado a las instalaciones del vendedor.
 
- ## CASO DAFITI
+ ## CASO DAFITI  
+
+* Ventajas y desventajas del pago contra entrega?
+
+* ¿ Cual es la clave del éxito de dafiti con esta forma de pago?
+
+* Algunas recomendaciones para tener un buen modelo de logística inversa
+
+*¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
 
 
