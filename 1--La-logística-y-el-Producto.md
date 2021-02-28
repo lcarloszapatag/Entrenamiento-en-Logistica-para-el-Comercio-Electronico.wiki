@@ -43,3 +43,13 @@ Quien asumirá el transporte
 * Transporte internacional
 
   * Aéreo o marítimo-Empresa d transporte internacional. Contenedor-carga suelta.
+
+* Casillero virtual, mensajería o correo trafico postal y envíos urgentes.
+
+
+* Nacionalización
+
+
+  * Legalización de la carga/ Agente aduanero
+
+  * Empresa de mensajería.
