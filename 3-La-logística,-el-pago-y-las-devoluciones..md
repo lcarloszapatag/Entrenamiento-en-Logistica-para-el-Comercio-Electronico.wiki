@@ -59,4 +59,5 @@ Nota:
 
 > No todos los prestadores de logística prestan este servicio. El servicio tiene costo...
 > Averiguar los tiempos, para decirle al cliente  y prestarle un buen servicio de logistica
+>Debe haber una logística para la devolución del dinero, debe hacer una logística para ello
 
