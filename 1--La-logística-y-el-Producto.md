@@ -9,3 +9,13 @@
  * ¿ Donde se va a almacenar?
   
  * ¿ Que pasa con el embalaje ?
+
+## 2. Características del producto
+
+  Tamaño
+
+  Fragilidad    :Costo, almacenamiento ,embalaje y costo.
+
+  Condiciones especiales
+
+  Valor
