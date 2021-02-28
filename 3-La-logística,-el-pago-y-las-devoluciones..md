@@ -83,6 +83,11 @@ Nota:
 
 * Ventajas y desventajas del pago contra entrega?
 
+    miedo a usar la tarjeta del crédito
+    tener  miedo a las diferentes pasarela de pago 
+    
+    
+
 * ¿ Cual es la clave del éxito de dafiti con esta forma de pago?
 
        Tener claro el costo del envió, de alguna forma tiene que
