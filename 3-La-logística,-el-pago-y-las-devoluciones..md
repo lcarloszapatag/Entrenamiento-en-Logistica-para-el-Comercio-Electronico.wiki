@@ -135,7 +135,8 @@ Nota:
 
       Riesgos de no tener un buen servicio al cliente  nos pueden  generar el llamado de 
       las autoridades a generar procesos de cierre empresa, multas etc
-
+      
+      Tener en cuenta que el costo de esta operación esta entre 2 al 5 % y los volúmenes de venta.
      
      .
 
