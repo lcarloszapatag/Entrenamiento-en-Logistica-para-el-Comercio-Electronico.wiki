@@ -1,1 +1,4 @@
-La logística, el pago y las devoluciones
+wicki La logística, el pago y las devoluciones
+
+![](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/La%20logistica,el%20pago%20y%20las%20devoluciones.jpg?raw=true)
+
