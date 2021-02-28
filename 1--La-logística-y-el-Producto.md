@@ -7,3 +7,5 @@
  * ¿Donde esta el proveedor?
 
  * ¿ Donde se va a almacenar?
+  
+ * ¿ Que pasa con el embalaje ?
