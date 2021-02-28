@@ -19,6 +19,9 @@ wicki La logística, el pago y las devoluciones
 
     ¿El cliente puede pagar solo en efectivo?
 
+        Algunas empresas ofrecen la opción de que el cliente pague en efectivo/datafono,
+        eso depende de cada empresa  
+
     Como le paga la empresa logística al vendedor:
       
         Normalmente le consigna en la cuenta que registro en el momento de 
