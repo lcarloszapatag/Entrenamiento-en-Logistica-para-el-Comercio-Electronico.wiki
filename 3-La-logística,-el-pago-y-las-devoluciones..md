@@ -65,4 +65,10 @@ Nota:
 
        Recolecciones en las instalaciones del comprador
 
+            Después de que el comprador realización 
+             devolución al vendedor, la empresa de mensajería
+            coordina la recolección del envió en la dirección definida por
+            el comprador  y lleva el envió en la dirección definida por el comprador
+            y lleva el envió a las instalaciones del vendedor.   
+
        Entrega de los envíos en un centro de atención 
