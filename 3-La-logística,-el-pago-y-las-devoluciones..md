@@ -116,4 +116,8 @@ Nota:
 
 * ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
 
+      Construyan un modelo de de logística inversa que sea sostenible
+      también cuente con integración tecnológica a pesar de sus costos
+      tener claro los costos con los proveedores de envíos
+
 
