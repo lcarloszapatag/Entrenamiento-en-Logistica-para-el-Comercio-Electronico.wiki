@@ -58,4 +58,5 @@ Nota:
    Nota sobre logística inversa inversa:
 
 > No todos los prestadores de logística prestan este servicio. El servicio tiene costo...
+> Averiguar los tiempos, para decirle al cliente  y prestarle un buen servicio de logistica
 
