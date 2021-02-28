@@ -15,7 +15,11 @@ wicki La logística, el pago y las devoluciones
 
    * Preguntas
 
-    
+    ¿El cliente puede ver el contenido antes de pagar?
+
+    ¿El cliente puede pagar solo en efectivo?
+
+    Como le paga la empresa logística al vendedor:
 
 
 * Logística Inversa 
