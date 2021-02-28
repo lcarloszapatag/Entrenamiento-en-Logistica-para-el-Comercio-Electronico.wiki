@@ -21,11 +21,15 @@
   Valor
 
 ## 3. El proveedor
+
+* Tipos
  Urbano
 
 Nacional             
 
 Internacional
+
+* Transporte
 
 Capacidad de Producción-despacho
 
