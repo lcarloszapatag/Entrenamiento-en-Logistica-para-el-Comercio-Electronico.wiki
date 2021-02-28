@@ -62,4 +62,4 @@ Nota:
 >Debe haber una logística para la devolución del dinero, debe hacer una logística para ello
 
 
-   *  Formas Logística Inversa 
+    *  Formas Logística Inversa 
