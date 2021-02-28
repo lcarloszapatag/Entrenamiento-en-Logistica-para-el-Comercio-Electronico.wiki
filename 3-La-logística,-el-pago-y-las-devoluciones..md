@@ -9,7 +9,7 @@ wicki La logística, el pago y las devoluciones
    siendo  altamente valorado
 ![Pago contra entrega con tarjeta](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/pagos-contraentrega-con-tarjeta.jpg?raw=true)
 
- *   
+  *   
 
   
 
