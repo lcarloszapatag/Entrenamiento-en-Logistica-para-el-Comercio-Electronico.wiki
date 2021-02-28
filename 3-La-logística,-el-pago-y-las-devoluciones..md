@@ -77,4 +77,8 @@ Nota:
            envía un sms, WhatApp o correo electrónico al comprador informándole 
           el código con el que puede presentarse con el producto a devolver a un centro atención,
            una vez recibido por parte de la empresa de mensajería 
-          será enviado a las instalaciones del vendedor
+          será enviado a las instalaciones del vendedor.
+
+ ## CASO DAFITI
+
+
