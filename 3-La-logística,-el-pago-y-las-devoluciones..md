@@ -83,8 +83,9 @@ Nota:
 
 * Ventajas y desventajas del pago contra entrega?
 
-    miedo a usar la tarjeta del crédito
-    tener  miedo a las diferentes pasarela de pago 
+      miedo a usar la tarjeta del crédito
+
+      tener  miedo a las diferentes pasarela de pago 
     
     
 
@@ -92,6 +93,8 @@ Nota:
 
        Tener claro el costo del envió, de alguna forma tiene que
        que salir este costo 
+
+       con pago contraentrega se vende mas 
 
 * Algunas recomendaciones para tener un buen modelo de logística inversa
 
