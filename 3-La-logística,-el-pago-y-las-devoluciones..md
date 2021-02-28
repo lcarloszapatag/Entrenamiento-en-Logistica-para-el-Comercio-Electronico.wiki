@@ -20,7 +20,10 @@ wicki La logística, el pago y las devoluciones
     ¿El cliente puede pagar solo en efectivo?
 
     Como le paga la empresa logística al vendedor:
-
+      
+        Normalmente le consigna en la cuenta que registro en el momento de 
+        hacer el acuerdo comercial, el pago se puede hacer diario, semanal 
+        o quincenal según las políticas de cada empresa 
 
 * Logística Inversa 
 
