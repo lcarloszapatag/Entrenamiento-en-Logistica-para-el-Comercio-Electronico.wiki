@@ -85,6 +85,9 @@ Nota:
 
 * ¿ Cual es la clave del éxito de dafiti con esta forma de pago?
 
+     Tener claro el costo del envió, de alguna forma tiene que
+     que salir este costo 
+
 * Algunas recomendaciones para tener un buen modelo de logística inversa
 
 * ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
