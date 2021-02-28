@@ -61,4 +61,5 @@ Nota:
 > Averiguar los tiempos, para decirle al cliente  y prestarle un buen servicio de logistica
 >Debe haber una logística para la devolución del dinero, debe hacer una logística para ello
 
-     *  Formas Logística Inversa 
+
+  *  Formas Logística Inversa 
