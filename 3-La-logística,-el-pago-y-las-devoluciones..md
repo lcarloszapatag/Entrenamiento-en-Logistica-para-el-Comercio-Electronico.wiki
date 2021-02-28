@@ -47,3 +47,13 @@ Nota:
      Una de las variables que mas valoran los compradores en el momento de comprar es un proceso
      de  fácil y claro en las devoluciones, por lo cual es importante informar al cliente:
 
+    Procedimientos Para solicitar devolución
+    
+    Canales de Comunicación
+
+    Costos
+
+    Tiempos
+
+    
+
