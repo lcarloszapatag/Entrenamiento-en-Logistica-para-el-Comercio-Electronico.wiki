@@ -94,7 +94,15 @@ Nota:
        Tener claro el costo del envió, de alguna forma tiene que
        que salir este costo 
 
-       con pago contraentrega se vende mas 
+       con pago contra entrega se vende mas 
+
+       Que la transportadora maneje datafono
+       
+       Que maneje recoger efectivo
+
+       tener en cuenta en valor que cobre por ventas ......
+
+       Se paga a Las transportadoras por que se tiene un riesgo.....
 
 * Algunas recomendaciones para tener un buen modelo de logística inversa
 
