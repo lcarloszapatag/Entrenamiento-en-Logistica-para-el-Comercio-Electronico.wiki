@@ -124,6 +124,9 @@ Nota:
      Mas de un tema de precios los clientes valoran mas la experiencia de atención
      al cliente, las devoluciones sean lo mas rápido posible, se pueda por ejemplo darle la opción de comprar
      otro producto sin recargo.
+
+     Que la experiencia sea tanto como traerme la tienda a mi domicilio y/o trabajo .
+     Que al cliente no le toque desplazarse
      .
 
 
