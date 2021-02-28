@@ -104,7 +104,9 @@ Nota:
 
        Se paga a Las transportadoras por que se tiene un riesgo.....
 
-* Algunas recomendaciones para tener un buen modelo de logística inversa
+* Algunas recomendaciones para tener un buen modelo de logística inversa 
+
+       Especificar al comprador tener el valor exacto....
 
 * ¿ indicadores clave para medir el pago contra entrega y la logística inversa, en un producto logístico?
 
