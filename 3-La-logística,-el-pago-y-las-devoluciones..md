@@ -5,12 +5,13 @@ wicki La logística, el pago y las devoluciones
 ## 1.LOGISTICA - PAGO Y DEVOLUCIONES
 
 * Pago contra entrega
-
+  * La seguridad, puntualidad y precios son altamente valorados en el uso de comercio electrónico por esto esta opcion de comercio electronico esta 
+   siendo  altamente valorado
 ![Pago contra entrega con tarjeta](https://github.com/lcarloszapatag/Entrenamiento-en-Logistica-para-el-Comercio-Electronico/blob/main/pagos-contraentrega-con-tarjeta.jpg?raw=true)
 
-* *   
+ *   
 
-  * La seguridad, puntualidad y precios son altamente valorados en el uso de comercio electrónico
+  
 
    Tipos de pagos:
 
